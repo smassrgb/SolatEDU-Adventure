@@ -1,0 +1,42 @@
+{
+  "app": "SolatEDU Adventure",
+  "version": 1,
+  "savedAt": "2026-11-28T17:52:43.100Z",
+  "selectedCharacter": "girl",
+  "frameDelay": 8,
+  "autoAnimate": false,
+  "movement": {
+    "facing": 1,
+    "posXRatio": 0.2109,
+    "isJumping": false,
+    "jumpOffset": 0
+  },
+  "spritesConfig": {
+    "boy": {
+      "jump": {
+        "cols": 7,
+        "rows": 1
+      },
+      "run": {
+        "cols": 7,
+        "rows": 1
+      },
+      "idle": {
+        "cols": 5,
+        "rows": 1
+      }
+    },
+    "girl": {
+      "jump": {
+        "cols": 8
+      },
+      "run": {
+        "cols": 8
+      },
+      "idle": {
+        "cols": 5,
+        "rows": 1
+      }
+    }
+  }
+}
